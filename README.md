@@ -4,6 +4,17 @@ This package is a **development scaffold**, not a complete production deployment
 
 > **เว็บไซต์เดโมพร้อมใช้งาน:** ดูที่โฟลเดอร์ [`site/`](site/README.md) — static website (HTML/CSS/JS) ครบทั้งหน้าร้าน ระบบตะกร้า/ชำระเงิน/สั่งทำ/ขายส่ง/ติดตามคำสั่งซื้อ และหลังบ้านเดโม เปิดดูได้ทันทีโดยไม่ต้องติดตั้ง PHP (เปิด `site/index.html` หรือรัน `site/start-server.bat`)
 
+## 🌐 เว็บออนไลน์ (GitHub Pages)
+
+**https://nynokza.github.io/ake-jj-hats/**
+
+- โฮสต์จาก branch `gh-pages` (เนื้อหาคือโฟลเดอร์ `site/` ที่ root) ผ่าน GitHub Pages (HTTPS)
+- หลังแก้ไฟล์ใน `site/` ให้ commit ลง `main` ก่อน แล้วอัปเดตเว็บออนไลน์ด้วย:
+  1. ดับเบิลคลิก `deploy-pages.bat` (สคริปต์จะ `git subtree split --prefix site` แล้ว push ขึ้น `gh-pages` ให้)
+  2. รอประมาณ 30–60 วินาที แล้วรีเฟรชเว็บ (ตรวจสถานะ build ได้ที่ `gh api repos/nynokza/ake-jj-hats/pages/builds/latest --jq .status`)
+
+> หมายเหตุ: โฟลเดอร์ `src/` (Laravel scaffold) และ `docs/` ไม่อยู่บนเว็บออนไลน์ — มีแค่ `site/` เท่านั้นที่ถูกเผยแพร่
+
 ## Confirmed project scope
 - Full Platform: E-Commerce + Custom Order + Wholesale
 - Thai + English
