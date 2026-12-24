@@ -1,5 +1,8 @@
 # Ake.JJ.Hats — เว็บไซต์เดโม (Static Site)
 
+> 🌐 **เว็บออนไลน์ (GitHub Pages):** https://nynokza.github.io/ake-jj-hats/
+> อัปเดตเว็บออนไลน์หลังแก้ไฟล์: commit ลง `main` แล้วดับเบิลคลิก `..\deploy-pages.bat` (push `site/` ขึ้น branch `gh-pages`)
+
 เว็บไซต์หน้าร้าน + ระบบหลังบ้านเดโมของ **Ake.JJ.Hats** สร้างจากข้อมูลในโฟลเดอร์ scaffold (`docs/MASTER_BLUEPRINT.md`, `PROJECT_MANIFEST.json`, `src/`) และข้อมูลร้านจากภาพหน้า Facebook ของร้าน (ชื่อร้าน อีเมล LINE และแนวงานปักหมวก)
 
 - เป็น **เว็บ static แท้** (HTML + CSS + JavaScript) ไม่ต้องใช้ PHP, Composer หรือ build step ใด ๆ
