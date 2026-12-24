@@ -1,0 +1,22 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+
+# Dependencies / build output (not used by the static site, but ignore if added later)
+node_modules/
+vendor/
+dist/
+build/
+
+# Local env & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# IDE / local tooling
+.vscode/
+.idea/
+*.swp

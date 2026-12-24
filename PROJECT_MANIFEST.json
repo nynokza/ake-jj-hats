@@ -1,0 +1,27 @@
+{
+  "project": "Ake.JJ.Hats",
+  "version": "1.0.0",
+  "scope": "Full Platform",
+  "languages": [
+    "th",
+    "en"
+  ],
+  "business_model": [
+    "ecommerce",
+    "custom_order",
+    "wholesale"
+  ],
+  "stack": [
+    "Laravel 12",
+    "Blade",
+    "Livewire 3",
+    "Alpine.js",
+    "Tailwind CSS",
+    "MySQL 8"
+  ],
+  "payment_methods": [
+    "bank_transfer",
+    "promptpay"
+  ],
+  "artifact_type": "Laravel integration scaffold; not a complete installed Laravel application"
+}
